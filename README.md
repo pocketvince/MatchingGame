@@ -66,3 +66,7 @@ Have fun!
 Inspiration: https://play.google.com/store/apps/details?id=com.LanguageMonster.KarfarolGames&pcampaignid=web_share
 
 Readme generator: https://www.makeareadme.com/
+
+## License
+
+MIT, see [LICENSE](LICENSE).
